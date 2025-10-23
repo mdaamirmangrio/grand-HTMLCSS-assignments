@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web page </title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: rgb(14, 25, 40);
+
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            display: flex;
+            justify-content: space-around;
+        }
+        ul {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+            font-size: 1.3rem;
+            
+        }
+        ul li a {
+        text-decoration: none;
+        color: white;
+        }
+         ul li a:hover {
+        color: rgb(0, 255, 136);
+         }
+
+         .header img {
+            width: 130px;
+            height: 60px;
+            margin-top: 10px;
+         }
+
+        .main {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 2rem;
+            gap: 3rem;
+            height: 80vh;
+            color: white;
+        }
+        .section {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 40%;
+        }
+
+        .section h1 {
+            font-size: 4rem;
+            margin: 0;
+        }
+        .image {
+            display: flex;
+            justify-content: center;
+            width: 60%;
+        } 
+        .image img {
+            width: 80%;
+            border-radius: 10px;
+
+        }
+        .section button {
+            width: 30%;
+            padding: 10px;
+            font-size: 1.5rem;
+            color: white;
+            background-color: rgb(59, 101, 252);
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="https://smit-quiz-apps.netlify.app/images/smit-logo.png" alt="saylani logo">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Privacy</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="main">
+        <div class="section">
+            <h1>This website is awesome</h1>
+            <p>this website has somesubtext that goes here under the main title its smaller font and color is lower contrast </p>
+            <button>Sign Up</button>
+        </div>
+        <div class="image">
+            <img src="https://startuppakistan.com.pk/wp-content/uploads/2024/05/images-2024-05-28T011426.170.jpeg"alt="image-section">
+        </div>
+    </div>
+</body>
+</html>

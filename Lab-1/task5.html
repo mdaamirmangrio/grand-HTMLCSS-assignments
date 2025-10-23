@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+<style>
+    body {
+        display: flex;
+        justify-content: center;
+
+        background-color: rgb(59, 59, 214);
+    }
+    .container {
+        width: 40%;
+        background-color: white;
+        justify-content: center;
+        align-items: center;
+        padding: 1rem;
+        margin: 2rem;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .header {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        border-bottom: 2px solid #007BFF; 
+        width: 100%;
+        margin-bottom: 1rem;
+        padding-bottom: 0.5rem;
+    }
+    .header p {
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: black;
+    }
+    .timingbtn {
+        font-weight: bold;
+        color: white;
+        background-color: #282828;
+        padding: 3px 7px;
+        border: none;
+        border-radius: 5px; 
+    }
+    .options p {
+        padding: 10px;
+        width: 80%;
+        margin: 1rem 2rem;
+        border: 1.2px solid #0d6efd;
+        border-radius: 5px;
+    }
+    h2 {
+        margin-left: 1rem;
+        margin-bottom: 1rem;
+        font-weight: bold;
+    }
+    .footer {
+        display: flex;
+        justify-content: space-between;
+        border-top: 1px solid #ccc;
+        margin-top: 3rem;
+        padding-top: 1rem;
+    }
+
+</style>
+
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <p>Awesome Quiz Application</p>
+            <button class="btn bg-primary-subtle">Time Left <span class="timingbtn">08</span></button>
+        </div>
+        <h2>1. What does html stands for</h2>
+        <div class="options">
+            <p class="bg-primary-subtle">Hyper Text Processor</p>
+            <p class="bg-success-subtle">Hyper Text Markup language <i class="fa-solid fa-check float-end"></i></p>
+            <p class="bg-danger-subtle">Hyper Text multiple language <i class="fa-solid fa-xmark float-end"></i></p>
+            <p class="bg-primary-subtle">Hyper Tool multi language</p>
+        </div>
+        <div class="footer">
+            <p>1 of 5 questions</p>
+            <button class="btn btn-primary">Next Question <i class="fa fa-arrow-right"></i></button>
+        </div>
+    </div>
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
